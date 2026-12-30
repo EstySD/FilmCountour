@@ -23,12 +23,12 @@ FilmCountour — приложение для поиска и просмотра 
 
 | Платформа | Версия | Скачать |
 | --- | --- | --- |
-| Windows x64 | **1.1.2** | [Установщик .exe](https://github.com/EstySD/FilmCountour/releases/download/v1.1.2/FilmCountour-1.1.2-win64.exe) |
-| Linux x86_64 | **1.1.2** | [AppImage](https://github.com/EstySD/FilmCountour/releases/download/v1.1.2/FilmCountour-1.1.2-x86_64.AppImage) |
-| Android 8.0+ | **0.5.5** | [Подписанный APK](https://github.com/EstySD/FilmCountour/releases/download/v1.1.2/FilmCountour-Android-0.5.5.apk) |
+| Windows x64 | **1.1.3** | [Установщик .exe](https://github.com/EstySD/FilmCountour/releases/download/v1.1.3/FilmCountour-1.1.3-win64.exe) |
+| Linux x86_64 | **1.1.3** | [AppImage](https://github.com/EstySD/FilmCountour/releases/download/v1.1.3/FilmCountour-1.1.3-x86_64.AppImage) |
+| Android 8.0+ | **0.5.6** | [Подписанный APK](https://github.com/EstySD/FilmCountour/releases/download/v1.1.3/FilmCountour-Android-0.5.6.apk) |
 
-[Что изменилось в v1.1.2](https://github.com/EstySD/FilmCountour/releases/tag/v1.1.2)
-· [Контрольные суммы SHA-256](https://github.com/EstySD/FilmCountour/releases/download/v1.1.2/SHA256SUMS)
+[Что изменилось в v1.1.3](https://github.com/EstySD/FilmCountour/releases/tag/v1.1.3)
+· [Контрольные суммы SHA-256](https://github.com/EstySD/FilmCountour/releases/download/v1.1.3/SHA256SUMS)
 
 ## Возможности
 
@@ -46,8 +46,8 @@ FilmCountour — приложение для поиска и просмотра 
 **Linux:** скачайте AppImage, разрешите выполнение и запустите его:
 
 ```sh
-chmod +x FilmCountour-1.1.2-x86_64.AppImage
-./FilmCountour-1.1.2-x86_64.AppImage
+chmod +x FilmCountour-1.1.3-x86_64.AppImage
+./FilmCountour-1.1.3-x86_64.AppImage
 ```
 
 AppImage собран на Ubuntu 24.04; запуск проверен на Arch Linux/KDE. Проверка рабочего стола Ubuntu для этой версии не проводилась.
